@@ -1,0 +1,84 @@
+
+
+.father 
+{
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    font-family: "Bitcount Single", system-ui;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-size: xx-large;
+    font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+
+
+.container{
+    width: 450px;
+    height: 600px;
+    border: 3px solid black;
+    border-radius: 24px;
+    text-align: center;
+    font-size: larger;
+
+}
+
+.btn{
+
+    padding: 10px;
+    border: 3px solid black;
+    border-radius: 8px;
+    color: black;
+    background-color: whitesmoke;
+    font-family: "Bitcount Single", system-ui;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-size: large;
+    font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+
+}
+
+#winner{
+    font-size: 48px;
+}
+
+.btn-snipt{
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    margin-top: 0px;
+    border: 3px solid black;
+    border-radius: 8px;
+    color: black;
+    background-color: whitesmoke;
+    font-family: "Bitcount Single", system-ui;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-size: larger;
+    font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+  
+}
+
+.togo{
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+}

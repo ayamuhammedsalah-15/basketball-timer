@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="timer.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="father">
+
+            <!-- HOME -->
+            <div class="container">
+                <h1>HOME</h1>
+                <h2 id="home-score">00</h2>
+                <div class="parent">
+                    <button class="btn" onclick="addHome(1)">+1</button>
+                    <button class="btn" onclick="addHome(2)">+2</button>
+                    <button class="btn" onclick="addHome(3)">+3</button>
+                </div>
+                <div class="togo">
+                    <div>
+                        <h3>QTR</h3>
+                        <button class="btn-snipt" onclick="nextQuarter()" id="qtr-el">1</button>
+                    </div>
+                    <div>
+                        <h3>ON</h3>
+                        <button class="btn-snipt" onclick="incrementOn()" id="on-el">6</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CENTER: Timer + Winner -->
+            <div class="container">
+                <h1 id="timer-el">05:00</h1>
+
+                <div style="margin: 10px 0;">
+                    <input id="timer-input" type="number" min="1" max="60" value="5"
+                        style="width:60px; font-size:1rem; text-align:center; border:2px solid black; border-radius:6px; padding:4px;"
+                        onchange="setTimer()" />
+                    <span style="font-size:0.9rem;"> min</span>
+                </div>
+
+                <div style="display:flex; justify-content:center; gap:8px; margin-bottom:10px;">
+                    <button class="btn" id="timer-btn" onclick="toggleTimer()">▶ Start</button>
+                    <button class="btn" onclick="resetTimer()">↺ Reset</button>
+                </div>
+
+                <div>
+                    <h1 id="winner">THE WINNER IS</h1>
+                </div>
+
+                <button class="btn" onclick="resetAll()" style="margin-top:16px;">Reset All</button>
+            </div>
+
+            <!-- GUEST -->
+            <div class="container">
+                <h1>GUEST</h1>
+                <h2 id="guest-score">00</h2>
+                <div>
+                    <button class="btn" onclick="addGuest(1)">+1</button>
+                    <button class="btn" onclick="addGuest(2)">+2</button>
+                    <button class="btn" onclick="addGuest(3)">+3</button>
+                </div>
+                <div class="togo">
+                    <div>
+                        <h3>DOWN</h3>
+                        <button class="btn-snipt" onclick="nextDown()" id="down-el">1st</button>
+                    </div>
+                    <div>
+                        <h3>To Go</h3>
+                        <button class="btn-snipt" onclick="incrementToGo()" id="togo-el">6</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <script src="timer.js"></script>
+    </body>
+</html>
